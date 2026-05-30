@@ -1,4 +1,4 @@
-# Lauty Fetch
+
 
 discord username checker / vanity sniper / user lookup tool.
 
