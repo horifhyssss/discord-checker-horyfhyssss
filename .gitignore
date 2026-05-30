@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.pyo
+
+# Environment
+.env
+.venv
+venv/
+
+# Project data
+usernames_disponibles.txt
+
+# Sensitive user configuration (contains API tokens, webhook URLs)
+apis.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
